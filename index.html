@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Latvian Woodcraft – Handcrafted Furniture in Riga, Latvia</title>
+    <meta name="description" content="Latvian Woodcraft creates bespoke wooden furniture in Riga, Latvia. Quality craftsmanship, sustainable materials.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        gsap.utils.toArray('.fade-in').forEach(section => {
+          gsap.fromTo(section, {opacity:0, y:40}, {
+            opacity:1, y:0, 
+            duration:1, 
+            ease:'power1.out',
+            scrollTrigger: {
+              trigger: section,
+              start: 'top 80%',
+            }
+          });
+        });
+      });
+    </script>
+    <link rel="icon" href="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=amber&shade=600" />
+  </head>
+  <body class="antialiased bg-white text-gray-900">
+
+    <!-- Hero Section -->
+    <div class="bg-white relative fade-in">
+      <header class="absolute inset-x-0 top-0 z-50">
+        <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8">
+          <div class="flex lg:flex-1 items-center">
+            <!-- Logo as text -->
+            <a href="#" class="-m-1.5 p-1.5 font-semibold text-xl tracking-tight text-amber-700">
+              <span class="sr-only">Latvian Woodcraft</span>
+              Latvian Woodcraft
+            </a>
+          </div>
+          <div class="flex lg:hidden">
+            <button type="button" command="show-modal" commandfor="mobile-menu" class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700">
+              <span class="sr-only">Open main menu</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="size-6">
+                <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="hidden lg:flex lg:gap-x-12">
+            <a href="#gallery" class="text-sm/6 font-semibold text-gray-900 hover:text-amber-700 transition">Gallery</a>
+            <a href="#features" class="text-sm/6 font-semibold text-gray-900 hover:text-amber-700 transition">Our Craft</a>
+            <a href="#about" class="text-sm/6 font-semibold text-gray-900 hover:text-amber-700 transition">About</a>
+            <a href="#contact" class="text-sm/6 font-semibold text-gray-900 hover:text-amber-700 transition">Contact</a>
+          </div>
+          <div class="hidden lg:flex lg:flex-1 lg:justify-end">
+            <a href="#contact" class="text-sm/6 font-semibold text-gray-900 hover:text-amber-700 transition">Request Quote <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </nav>
+        <!-- Mobile menu (hidden on desktop) -->
+        <!-- You may implement with your preferred dialog/modal. For demo, it's omitted -->
+      </header>
+
+      <!-- Hero main content -->
+      <div class="relative isolate pt-24 pb-32 sm:pt-40 lg:pb-40">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8 flex flex-col-reverse lg:flex-row items-center gap-12">
+          <div class="w-full lg:w-1/2 mt-10 lg:mt-0">
+            <h1 class="text-4xl font-extrabold tracking-tight text-pretty text-gray-900 sm:text-5xl lg:text-balance">
+              Bespoke Wooden Furniture, Handcrafted in Riga
+            </h1>
+            <p class="mt-6 text-lg leading-8 text-gray-600">
+              Latvian Woodcraft designs and builds custom furniture from sustainably sourced Baltic wood. From modern tables to timeless cabinetry, we create pieces that warm your space for generations.
+            </p>
+            <div class="mt-10 flex items-center gap-x-6">
+              <a href="#contact" class="rounded-md bg-amber-700 px-6 py-3 text-base font-semibold text-white shadow-sm hover:bg-amber-800 transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700">
+                Get a Quote
+              </a>
+              <a href="#gallery" class="text-base font-semibold text-amber-700 hover:text-amber-800 transition">
+                See Our Work <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+          <div class="w-full lg:w-1/2">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80"
+                 alt="Handcrafted chair and table in a workshop."
+                 class="w-full h-auto object-cover rounded-xl shadow-lg" style="aspect-ratio: 5/3;" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="bg-gray-50 py-20 fade-in">
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl lg:text-center">
+          <h2 class="text-base/7 font-semibold text-amber-700">Furniture Gallery</h2>
+          <p class="mt-2 text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl lg:text-balance">
+            Explore Recent Projects
+          </p>
+          <p class="mt-6 text-lg/8 text-gray-600">
+            From custom dining tables to fitted cabinetry and heirloom pieces, every item is made to order with care and skill.
+          </p>
+        </div>
+        <div class="mx-auto mt-16 max-w-4xl grid grid-cols-1 gap-8 md:grid-cols-2">
+          <img src="https://images.unsplash.com/photo-1595520296484-1c1b1d253b8d?w=800&q=80"
+            alt="Elegant wooden shelf with handmade details."
+            class="w-full h-auto object-cover rounded-xl"
+            style="aspect-ratio: 4/3;" />
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80"
+            alt="Master woodworker sanding a solid oak table."
+            class="w-full h-auto object-cover rounded-xl"
+            style="aspect-ratio: 4/3;" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Section -->
+    <div id="features" class="bg-white py-24 sm:py-32 fade-in">
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl lg:text-center">
+          <h2 class="text-base/7 font-semibold text-amber-700">Craftsmanship & Care</h2>
+          <p class="mt-2 text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl lg:text-balance">
+            What Sets Latvian Woodcraft Apart
+          </p>
+          <p class="mt-6 text-lg/8 text-gray-600">
+            Each project is a partnership. We combine old-world techniques with modern designs and sustainable methods, producing furniture that's truly unique.
+          </p>
+        </div>
+        <div class="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-4xl">
+          <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-10 lg:max-w-none lg:grid-cols-2 lg:gap-y-16">
+            <div class="relative pl-16">
+              <dt class="text-base/7 font-semibold text-gray-900">
+                <div class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-amber-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="size-6 text-white">
+                    <path d="M4.5 12.75l6 6 9-13.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                Locally Sourced Baltic Wood
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                We source all our timber ethically from Latvian and Baltic forests, ensuring high quality and sustainability.
+              </dd>
+            </div>
+            <div class="relative pl-16">
+              <dt class="text-base/7 font-semibold text-gray-900">
+                <div class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-amber-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="size-6 text-white">
+                    <path d="M12 6v6l4 2" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="12" cy="12" r="9" stroke-linecap="round" stroke-linejoin="round"></circle>
+                  </svg>
+                </div>
+                Timeless, Durable Construction
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                Every piece is built to last a lifetime using time-tested joinery and finishes, blending function and style.
+              </dd>
+            </div>
+            <div class="relative pl-16">
+              <dt class="text-base/7 font-semibold text-gray-900">
+                <div class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-amber-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="size-6 text-white">
+                    <path d="M7 8h10M7 16h10M7 12h10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                Fully Customized Designs
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                From dimensions to wood type and finish, every aspect is tailored to fit your vision and lifestyle.
+              </dd>
+            </div>
+            <div class="relative pl-16">
+              <dt class="text-base/7 font-semibold text-gray-900">
+                <div class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-amber-700">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" class="size-6 text-white">
+                    <path d="M12 16.5V8.25m0 0 4 4m-4-4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                Personal Service & Delivery
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                We guide you through the process, from initial sketches to local delivery and installation throughout Latvia.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="bg-gray-50 py-24 sm:py-32 fade-in">
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <dl class="grid grid-cols-1 gap-x-8 gap-y-16 text-center lg:grid-cols-3">
+          <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+            <dt class="text-base/7 text-gray-600">Years of Craftsmanship</dt>
+            <dd class="order-first text-3xl font-semibold tracking-tight text-gray-900 sm:text-5xl">22</dd>
+          </div>
+          <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+            <dt class="text-base/7 text-gray-600">Bespoke Pieces Built</dt>
+            <dd class="order-first text-3xl font-semibold tracking-tight text-gray-900 sm:text-5xl">&gt;1200</dd>
+          </div>
+          <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+            <dt class="text-base/7 text-gray-600">Clients in Latvia & Europe</dt>
+            <dd class="order-first text-3xl font-semibold tracking-tight text-gray-900 sm:text-5xl">480+</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <!-- About Us Section -->
+    <section id="about" class="bg-white py-20 fade-in">
+      <div class="mx-auto max-w-7xl px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
+        <div class="w-full md:w-1/2 mb-10 md:mb-0">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800&q=80"
+               alt="Woodworker in Latvian workshop."
+               class="w-full h-auto object-cover rounded-xl"
+               style="aspect-ratio: 3/2;" />
+        </div>
+        <div class="w-full md:w-1/2">
+          <h2 class="text-4xl font-semibold tracking-tight text-balance text-gray-900 sm:text-5xl mb-4">About Latvian Woodcraft</h2>
+          <p class="text-lg text-gray-600 mb-4">
+            Based in Riga, Latvian Woodcraft is a family workshop led by master woodworker Edgars Kalniņš. For over two decades, we've served clients across Latvia and the EU with passion and skill.
+          </p>
+          <p class="text-lg text-gray-600 mb-6">
+            We believe in lasting quality, honest materials, and forming collaborative relationships with every customer. Whether it's a timeless table, a modern kitchen, or a unique gift, our goal is to bring your ideas to life in wood.
+          </p>
+          <a href="#contact" class="inline-block rounded-md bg-amber-700 px-6 py-3 text-base font-semibold text-white shadow-sm hover:bg-amber-800 transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700">
+            Start Your Project
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <div id="contact" class="isolate bg-gray-50 px-6 py-24 sm:py-32 lg:px-8 fade-in relative">
+      <div aria-hidden="true" class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80">
+        <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
+         class="relative left-1/2 -z-10 aspect-[1155/678] w-[144.5rem] max-w-none -translate-x-1/2 rotate-[30deg] bg-gradient-to-tr from-[#fde68a] to-[#fffbeb] opacity-20 sm:left-[calc(50%-40rem)] sm:w-[288.75rem]">
+        </div>
+      </div>
+      <div class="mx-auto max-w-2xl text-center">
+        <h2 class="text-4xl font-semibold tracking-tight text-balance text-gray-900 sm:text-5xl">Contact Latvian Woodcraft</h2>
+        <p class="mt-2 text-lg/8 text-gray-600">
+          Get in touch to discuss your project or request a custom quote.
+        </p>
+      </div>
+      <form action="#" method="POST" class="mx-auto mt-16 max-w-xl sm:mt-20">
+        <div class="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
+          <div>
+            <label for="first-name" class="block text-sm/6 font-semibold text-gray-900">First name</label>
+            <div class="mt-2.5">
+              <input id="first-name" type="text" name="first-name" autocomplete="given-name"
+                     class="block w-full rounded-md bg-white/70 px-3.5 py-2 text-base text-gray-900 ring-1 ring-inset ring-gray-300 outline-none placeholder:text-gray-400 focus:ring-2 focus:ring-amber-700 transition" />
+            </div>
+          </div>
+          <div>
+            <label for="last-name" class="block text-sm/6 font-semibold text-gray-900">Last name</label>
+            <div class="mt-2.5">
+              <input id="last-name" type="text" name="last-name" autocomplete="family-name"
+                     class="block w-full rounded-md bg-white/70 px-3.5 py-2 text-base text-gray-900 ring-1 ring-inset ring-gray-300 outline-none placeholder:text-gray-400 focus:ring-2 focus:ring-amber-700 transition" />
+            </div>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="email" class="block text-sm/6 font-semibold text-gray-900">Email</label>
+            <div class="mt-2.5">
+              <input id="email" type="email" name="email" autocomplete="email"
+                     class="block w-full rounded-md bg-white/70 px-3.5 py-2 text-base text-gray-900 ring-1 ring-inset ring-gray-300 outline-none placeholder:text-gray-400 focus:ring-2 focus:ring-amber-700 transition" />
+            </div>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="phone" class="block text-sm/6 font-semibold text-gray-900">Phone (optional)</label>
+            <div class="mt-2.5">
+              <input id="phone" type="tel" name="phone" autocomplete="tel"
+                     class="block w-full rounded-md bg-white/70 px-3.5 py-2 text-base text-gray-900 ring-1 ring-inset ring-gray-300 outline-none placeholder:text-gray-400 focus:ring-2 focus:ring-amber-700 transition" />
+            </div>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="message" class="block text-sm/6 font-semibold text-gray-900">Message</label>
+            <div class="mt-2.5">
+              <textarea id="message" name="message" rows="4"
+                        class="block w-full rounded-md bg-white/70 px-3.5 py-2 text-base text-gray-900 ring-1 ring-inset ring-gray-300 outline-none placeholder:text-gray-400 focus:ring-2 focus:ring-amber-700 transition"></textarea>
+            </div>
+          </div>
+        </div>
+        <div class="mt-10">
+          <button type="submit" class="block w-full rounded-md bg-amber-700 px-6 py-3 text-base font-semibold text-white shadow-sm hover:bg-amber-800 transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700">
+            Send Inquiry
+          </button>
+        </div>
+      </form>
+      <div class="mx-auto max-w-xl text-center pt-10 text-gray-600 text-base">
+        Or call us: <a href="tel:+3711234567" class="text-amber-700 underline">+371 1234 567</a><br>
+        Visit: Krišjāņa Barona 32, Riga, Latvia
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-8 text-center text-sm text-gray-500">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div>&copy; 2024 Latvian Woodcraft. All Rights Reserved.</div>
+        <div class="space-x-4">
+          <a href="#" class="hover:text-amber-700 transition">Instagram</a>
+          <a href="#" class="hover:text-amber-700 transition">Facebook</a>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
